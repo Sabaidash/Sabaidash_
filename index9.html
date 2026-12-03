@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Панель керування</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  
+    <header class="header">
+        <h1>Control<span>Panel</span></h1>
+        <div class="header__user">
+            <span>Адміністратор</span>
+            <img src="https://i.pravatar.cc/80?img=12" alt="Аватар адміністратора">
+        </div>
+    </header>
+
+    
+    <aside class="sidebar">
+        <h3>МЕНЮ</h3>
+        <a class="sidebar__link sidebar__link--active" href="#">📊 Головна</a>
+        <a class="sidebar__link" href="#users">👥 Користувачі</a>
+        <a class="sidebar__link" href="#sales">💰 Продажі</a>
+        <a class="sidebar__link" href="#messages">✉ Повідомлення</a>
+        <a class="sidebar__link" href="#settings">⚙ Налаштування</a>
+    </aside>
+
+    
+    <main class="main">
+        <div class="main__heading">
+            <h2>Панель керування</h2>
+            <p>Огляд основних показників системи</p>
+        </div>
+
+        <section class="dashboard-grid">
+
+         
+            <article class="card card--statistics">
+                <h3>Загальна статистика</h3>
+                <div class="statistics">
+                    <div>
+                        <p>Дохід</p>
+                        <h2>125 400 грн</h2>
+                        <span class="positive">+12.5%</span>
+                    </div>
+                    <div>
+                        <p>Відвідувачі</p>
+                        <h2>8 542</h2>
+                        <span class="positive">+8.2%</span>
+                    </div>
+                    <div>
+                        <p>Замовлення</p>
+                        <h2>1 245</h2>
+                        <span class="positive">+15.4%</span>
+                    </div>
+                </div>
+            </article>
+
+           
+            <article class="card card--users" id="users">
+                <h3>Користувачі</h3>
+                <div class="big-number">2 845</div>
+                <p>Зареєстрованих користувачів</p>
+                <span class="positive">+124 цього місяця</span>
+            </article>
+
+            
+            <article class="card card--sales" id="sales">
+                <h3>Продажі</h3>
+                <div class="big-number">456</div>
+                <p>Продажів за місяць</p>
+                <span class="positive">+18% за місяць</span>
+            </article>
+
+            
+            <article class="card card--chart">
+                <h3>Активність за тиждень</h3>
+                <div class="chart">
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:45%"></div>
+                        <span>Пн</span>
+                    </div>
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:70%"></div>
+                        <span>Вт</span>
+                    </div>
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:55%"></div>
+                        <span>Ср</span>
+                    </div>
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:90%"></div>
+                        <span>Чт</span>
+                    </div>
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:65%"></div>
+                        <span>Пт</span>
+                    </div>
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:80%"></div>
+                        <span>Сб</span>
+                    </div>
+                    <div class="chart__item">
+                        <div class="chart__bar" style="height:50%"></div>
+                        <span>Нд</span>
+                    </div>
+                </div>
+            </article>
+
+            
+            <article class="card card--messages" id="messages">
+                <h3>Повідомлення</h3>
+                <div class="big-number">18</div>
+                <p>Нових повідомлень</p>
+                <a href="#messages">Переглянути всі →</a>
+            </article>
+
+            
+            <article class="card card--activity">
+                <h3>Останні користувачі</h3>
+
+                <div class="user">
+                    <img src="https://i.pravatar.cc/80?img=5" alt="Фото користувача">
+                    <div>
+                        <b>Олександра</b>
+                        <p>Новий користувач</p>
+                    </div>
+                </div>
+
+                <div class="user">
+                    <img src="https://i.pravatar.cc/80?img=9" alt="Фото користувача">
+                    <div>
+                        <b>Марія</b>
+                        <p>Новий користувач</p>
+                    </div>
+                </div>
+
+                <div class="user">
+                    <img src="https://i.pravatar.cc/80?img=15" alt="Фото користувача">
+                    <div>
+                        <b>Андрій</b>
+                        <p>Новий користувач</p>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    
+    <footer class="footer">
+        © 2026 ControlPanel. Усі права захищені.
+    </footer>
+
+</div>
+
+</body>
+</html>
