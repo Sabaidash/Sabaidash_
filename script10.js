@@ -1,6 +1,4 @@
-"use strict";
-
-// Завдання 1
+//Завдання 1
 console.log("JavaScript успішно підключено!");
 
 
